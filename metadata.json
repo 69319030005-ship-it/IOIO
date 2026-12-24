@@ -1,0 +1,6 @@
+{
+  "name": "สมุดเงิน",
+  "description": "แอปจดรายรับ–รายจ่าย พร้อม Dashboard สรุปภาพรวม กราฟสัดส่วนค่าใช้จ่ายรายหมวดหมู่ ระบบแจ้งเตือนเกินงบ ล็อกอินด้วย Google และซิงก์ข้อมูลเรียลไทม์ผ่าน Firebase",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
